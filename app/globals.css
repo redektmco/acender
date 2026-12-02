@@ -584,6 +584,9 @@ a {
 .hero__visual {
   position: relative;
   padding-left: 56px;
+  /* O papel da conta pendura abaixo da foto, para não cobrir o rosto e o tronco do dono */
+  --conta-desce: 150px;
+  margin-bottom: var(--conta-desce);
 }
 
 .hero__foto {
@@ -598,7 +601,7 @@ a {
 .conta--hero {
   position: absolute;
   left: 0;
-  bottom: 36px;
+  bottom: calc(var(--conta-desce) * -1);
   width: min(340px, 74%);
 }
 
@@ -1893,6 +1896,7 @@ a {
   .hero__visual {
     padding-left: 0;
     margin-top: 8px;
+    margin-bottom: 0;
   }
 
   .hero__foto {
@@ -1907,7 +1911,7 @@ a {
     bottom: auto;
     width: calc(100% - 32px);
     max-width: 380px;
-    margin: -96px auto 0;
+    margin: -40px auto 0;
   }
 
   .cred__lista {
