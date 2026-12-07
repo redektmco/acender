@@ -19,7 +19,7 @@ Landing page de energia solar por assinatura da ACENDER, com simulador de econom
 
 ## O que chega no ClickUp
 
-`POST` em JSON com `status` (qualificado, conta-baixa, grupo-a, residencial), `residencial` (true/false), `simulacao` (conta mensal, segmento, cidade, tipo de conta, economia estimada por mês e por ano), `contato` (nome, empresa, WhatsApp), `campanha` (UTMs, gclid, fbclid, URL de entrada) e `anexo` (foto ou PDF da conta em base64, até 4 MB, quando enviado).
+`POST` em JSON com `status` (qualificado, conta-baixa, grupo-a, residencial), `residencial` (true/false), `simulacao` (conta mensal, segmento, cidade, tipo de conta, economia estimada por mês e por ano), `contato` (nome, empresa, WhatsApp, e-mail), `campanha` (UTMs, gclid, fbclid, URL de entrada) e `anexo` (foto ou PDF da conta em base64, até 4 MB, quando enviado).
 
 ## Eventos de rastreamento
 
@@ -53,3 +53,7 @@ npm run dev
 - [ ] Validar a fórmula do simulador: (conta − R$ 100) × 20%.
 - [ ] Trocar as fotos de banco por fotos e vídeo de drone da ACENDER.
 - [ ] WhatsApp, webhook do ClickUp, Política de Privacidade, razão social, CNPJ e endereço.
+
+## Envio da simulação por WhatsApp e e-mail
+
+Desde 07/12/2026 o lead só vê a economia depois de deixar nome, empresa, WhatsApp e e-mail, e a página diz que a simulação também foi enviada para o WhatsApp e o e-mail dele. A LP não faz esse envio: configure no ClickUp (ou na ferramenta que recebe o webhook) uma automação que mande `simulacao.economia_estimada_mes` e `simulacao.economia_estimada_ano` para `contato.whatsapp_e164` e `contato.email`.

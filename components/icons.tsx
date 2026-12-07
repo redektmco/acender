@@ -75,7 +75,7 @@ export const IconContaSubindo = (p: P) => (
   </Svg>
 );
 
-/** Placa exige investimento e obra. */
+/** Painel exige investimento e obra. */
 export const IconPlacaCusto = (p: P) => (
   <Svg {...p}>
     <path d="M2.5 13.5l3-8h11l3 8z" />

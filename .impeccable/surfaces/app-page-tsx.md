@@ -30,6 +30,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 ## Open decisions
 
 - Fórmula do simulador ((conta − R$ 100) × 20%) a validar com a ACENDER.
-- Prazo até o primeiro crédito, multa de saída sem aviso, redação jurídica do FAQ 10 e do aviso legal.
+- Multa de saída sem aviso, redação jurídica do FAQ 10 e do aviso legal. (Prazo confirmado: até 90 dias após a troca de titularidade.)
+- Envio automático da simulação por WhatsApp e e-mail (a LP promete; depende de automação no ClickUp ou da equipe).
 - Número de WhatsApp, webhook do ClickUp, Política de Privacidade, Termos, razão social, CNPJ e endereço.
 - Fotos e vídeo de drone reais da ACENDER; depoimentos reais (Dobra 8).

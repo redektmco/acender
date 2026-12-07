@@ -64,7 +64,7 @@ export default function Home() {
             </div>
             <ul className="checks hero__checks">
               <li>
-                <IconCheck /> Sem instalar placa, sem obra e sem investimento
+                <IconCheck /> Sem instalar painel, sem obra e sem investimento
               </li>
               <li>
                 <IconCheck /> Sem taxa de adesão e sem fidelidade
@@ -140,9 +140,9 @@ export default function Home() {
               <h2 id="dor-titulo">A conta de luz virou um dos maiores custos fixos do seu negócio?</h2>
               <p>
                 Freezer ligado 24 horas, câmara fria, balcão refrigerado, máquina que não pode parar. Todo mês a conta chega mais alta e corta direto na sua margem.
-                E as saídas que aparecem quase sempre pedem dinheiro na frente: comprar placa, fazer obra, esperar anos para o investimento se pagar.
+                E as saídas que aparecem quase sempre pedem dinheiro na frente: comprar painel solar, fazer obra, esperar anos para o investimento se pagar.
               </p>
-              <p>Se o imóvel é alugado, piorou: instalar placa nem é opção.</p>
+              <p>Se o imóvel é alugado, piorou: instalar painel nem é opção.</p>
               <ul className="dor__icones">
                 <li>
                   <IconFreezer /> Equipamento ligado o dia todo
@@ -151,7 +151,7 @@ export default function Home() {
                   <IconContaSubindo /> Conta subindo todo mês
                 </li>
                 <li>
-                  <IconPlacaCusto /> Placa exige investimento e obra
+                  <IconPlacaCusto /> Painel exige investimento e obra
                 </li>
               </ul>
               <p className="dor__fecho">Existe um jeito de economizar sem mexer em nada disso.</p>
@@ -317,7 +317,7 @@ export default function Home() {
         <section className="final" aria-labelledby="final-titulo">
           <div className="final__conteudo wrap">
             <Raios className="final__raios" />
-            <h2 id="final-titulo">Cada mês sem simular é economia que fica na conta da Coelba</h2>
+            <h2 id="final-titulo">Cada mês sem a ACENDER é dinheiro a menos no caixa da sua empresa</h2>
             <p>Leva menos de 1 minuto para ver quanto sua empresa pode economizar. Sem compromisso, sem custo e sem precisar instalar nada.</p>
             <div className="final__acoes">
               <a href="#simulador" className="btn btn--azul btn--grande">

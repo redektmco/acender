@@ -16,7 +16,7 @@ Dono de comércio ou de pequena indústria na Bahia (açougue, mercado, padaria,
 
 ## Product Purpose
 
-LP de sprint (Fast Traffic) da ACENDER: energia solar por assinatura. O visitante simula a economia em 4 perguntas, vê a economia estimada na hora e deixa o WhatsApp para receber a proposta. Sucesso = lead qualificado (conta ≥ R$ 300, Grupo B, Bahia) que manda a foto da fatura pelo WhatsApp em até 5 minutos.
+LP de sprint (Fast Traffic) da ACENDER: energia solar por assinatura. O visitante responde 4 perguntas, deixa nome, empresa, WhatsApp e e-mail e só então vê a economia estimada (troca de valor pedida pelo cliente em 07/12/2026); o resultado também deve ser enviado por WhatsApp e e-mail pela ACENDER. Sucesso = lead qualificado (conta ≥ R$ 300, Grupo B, Bahia) que manda a foto da fatura pelo WhatsApp em até 5 minutos.
 
 ## Positioning
 
@@ -38,7 +38,11 @@ A ACENDER constrói e opera usinas solares próprias na Bahia (40 usinas, desde 
 - Sempre kWh para consumo e créditos, nunca só kW.
 - Abrangência: Bahia inteira, não só Salvador.
 - Não citar concorrentes.
-- Não mostrar obra ou montagem de placa como se o cliente fosse instalar algo.
+- Não mostrar obra ou montagem de painel como se o cliente fosse instalar algo.
+- Usar "painel", nunca "placa".
+- A energia continua sendo entregue pela Coelba; a ACENDER só compensa créditos na conta. Nunca dizer que "a energia vem das usinas".
+- Modelo de cobrança (cliente, 07/12/2026): a ACENDER faz a troca de titularidade da conta junto à Coelba e paga a Coelba; o cliente recebe uma fatura única da ACENDER com as informações da conta da Coelba, o desconto do mês e código de barras ou QR Code. Funciona mesmo com a conta no nome de terceiros.
+- Prazo: economia em até 90 dias após a troca de titularidade.
 - Residências são atendidas, mas não entram na comunicação da página.
 - Dobra de depoimentos só vai ao ar com depoimentos reais autorizados; até lá, fica fora.
 
@@ -54,7 +58,7 @@ A ACENDER constrói e opera usinas solares próprias na Bahia (40 usinas, desde 
 - Copy completa da agência (Copy da Landing Page — ACENDER, Fast Traffic, 01/12/2026).
 - Números confirmados na copy: 40 usinas na Bahia, desde 2018, até 20% de economia estimada, R$ 0 de investimento/obra/adesão.
 - Sem fotos nem vídeo da ACENDER ainda: usina por banco de imagem licenciado e dono de comércio gerado por IA, ambos provisórios.
-- Sem depoimentos. Prazo até o primeiro crédito, multa de saída e redação jurídica do FAQ pendentes.
+- Sem depoimentos. Multa de saída e redação jurídica do FAQ pendentes. Prazo confirmado: até 90 dias após a troca de titularidade.
 
 ## Product Principles
 

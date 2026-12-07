@@ -32,6 +32,8 @@ function maskPhone(v: string) {
   return `(${d.slice(0, 2)}) ${d.slice(2, 7)}-${d.slice(7)}`;
 }
 
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
 const MENSAGEM: Record<Exclude<Status, "qualificado">, { titulo: string; texto: string; botao: string }> = {
   "conta-baixa": {
     titulo: "Por enquanto, ainda não é para a sua conta",
@@ -461,6 +463,7 @@ function Resultado({
   const [nome, setNome] = useState("");
   const [empresa, setEmpresa] = useState("");
   const [whats, setWhats] = useState("");
+  const [email, setEmail] = useState("");
   const [arquivo, setArquivo] = useState<File | null>(null);
   const [aceite, setAceite] = useState(false);
   const [website, setWebsite] = useState("");
@@ -474,6 +477,7 @@ function Resultado({
     if (qualificado && empresa.trim().length < 2) e.empresa = "Escreva o nome da empresa.";
     const d = whats.replace(/\D/g, "");
     if (d.length < 10 || d.length > 11) e.whats = "WhatsApp com DDD, por exemplo (71) 99999-9999.";
+    if (!EMAIL_RE.test(email.trim())) e.email = "Escreva um e-mail válido, por exemplo nome@empresa.com.br.";
     if (arquivo && arquivo.size > MAX_FILE_BYTES) e.arquivo = "Arquivo acima de 4 MB. Mande uma foto menor ou envie pelo WhatsApp depois.";
     if (!aceite) e.aceite = "Marque a caixa para a gente poder falar com você.";
     return e;
@@ -502,6 +506,7 @@ function Resultado({
           nome: nome.trim(),
           empresa: empresa.trim(),
           whatsapp: whats,
+          email: email.trim(),
           consentimento: aceite,
           website,
           origem: captureAttribution(),
@@ -523,8 +528,8 @@ function Resultado({
       if (qualificado) {
         q.set("empresa", empresa.trim());
         q.set("economia", String(economia));
+        q.set("valor", String(conta));
       }
-      if (arquivo) q.set("conta", "1");
       onEnviado(q.toString());
     } catch {
       setFalha("Não conseguimos enviar agora. Confira sua conexão e tente de novo, ou chame a gente no WhatsApp.");
@@ -539,22 +544,21 @@ function Resultado({
       {qualificado ? (
         <>
           <h3 ref={tituloRef} tabIndex={-1} className="sim__resultado-titulo">
-            Sua empresa pode economizar até <span className="marca-sol">{brl(economia)}/mês</span>.
+            Sua simulação está pronta
           </h3>
           <p className="sim__resultado-texto">
-            Isso dá até <strong>{brl(economia * 12)} por ano</strong> de volta para o seu caixa.
+            Preencha seus dados para ver a economia estimada da sua empresa. Também enviamos o resultado para o seu WhatsApp e e-mail.
           </p>
           <ContaPapel
-            className="conta--sim"
+            className="conta--sim conta--bloqueada"
             titulo="Sua simulação"
             marca={`${cidade} · BA`}
             linhas={[
               { rotulo: "Conta de luz hoje", valor: `${brl(conta)}/mês` },
               { rotulo: "Créditos de energia solar", valor: "na conta da Coelba", destaque: true },
             ]}
-            economia={brl(economia)}
-            economiaAno={brl(economia * 12)}
-            rodape="Valor estimado com base na conta informada. A economia real depende do seu consumo em kWh e dos créditos injetados pela usina em cada mês."
+            economia="R$ •••"
+            economiaAno="R$ •••"
           />
         </>
       ) : (
@@ -567,7 +571,7 @@ function Resultado({
       )}
 
       <form className="dados" onSubmit={enviar} noValidate>
-        <p className="dados__titulo">{qualificado ? "Receba sua proposta pelo WhatsApp" : "Deixe seu contato"}</p>
+        <p className="dados__titulo">{qualificado ? "Para onde enviamos sua simulação?" : "Deixe seu contato"}</p>
         <div className="dados__grade">
           <Campo id={`${uid}-nome`} rotulo="Seu nome" erro={erros.nome}>
             <input
@@ -602,6 +606,19 @@ function Resultado({
               onChange={(e) => setWhats(maskPhone(e.target.value))}
               aria-invalid={!!erros.whats}
               aria-describedby={erros.whats ? `${uid}-whats-erro` : undefined}
+            />
+          </Campo>
+          <Campo id={`${uid}-email`} rotulo="E-mail" erro={erros.email}>
+            <input
+              id={`${uid}-email`}
+              type="email"
+              inputMode="email"
+              autoComplete="email"
+              placeholder="nome@empresa.com.br"
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              aria-invalid={!!erros.email}
+              aria-describedby={erros.email ? `${uid}-email-erro` : undefined}
             />
           </Campo>
         </div>
@@ -645,7 +662,7 @@ function Resultado({
               <IconCheck />
             </span>
             <span>
-              Concordo em ser contatado pela ACENDER pelo WhatsApp e telefone sobre esta proposta, conforme a{" "}
+              Concordo em receber a simulação e ser contatado pela ACENDER por WhatsApp, e-mail e telefone, conforme a{" "}
               {PRIVACY_URL ? (
                 <a href={PRIVACY_URL} target="_blank" rel="noopener noreferrer">
                   Política de Privacidade
@@ -677,12 +694,12 @@ function Resultado({
         ) : null}
 
         <button type="submit" className="btn btn--sol btn--largo" disabled={enviando} aria-busy={enviando}>
-          {enviando ? "Enviando…" : qualificado ? "Quero receber minha proposta" : msg!.botao}
+          {enviando ? "Enviando…" : qualificado ? "Ver minha economia" : msg!.botao}
           {enviando ? null : <IconArrow />}
         </button>
         {qualificado ? (
           <p className="dados__micro">
-            Um especialista da ACENDER fala com você pelo WhatsApp em poucos minutos, em horário comercial. Sem compromisso.
+            Sem compromisso. Um especialista da ACENDER fala com você pelo WhatsApp em horário comercial.
           </p>
         ) : null}
       </form>

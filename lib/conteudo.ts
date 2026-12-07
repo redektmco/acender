@@ -19,19 +19,25 @@ export const PASSOS = [
   {
     titulo: "Comece a economizar.",
     texto:
-      "Os créditos de energia solar entram na sua conta da Coelba e o valor da fatura cai. Você só começa a pagar a ACENDER depois de receber os créditos.",
+      "A ACENDER faz a troca de titularidade junto à Coelba e, em até 90 dias, os créditos de energia solar começam a abater o seu consumo. Você passa a receber uma fatura única da ACENDER, já com o desconto.",
   },
 ] as const;
 
 export const SEM_PEGADINHA = [
-  { titulo: "Sem obra e sem placa", texto: "Nada é instalado na sua empresa. A energia vem das nossas usinas." },
+  {
+    titulo: "Sem obra e sem painel",
+    texto: "Nada é instalado na sua empresa. A energia continua chegando pela Coelba, e a geração das nossas usinas vira crédito que abate o seu consumo.",
+  },
   { titulo: "Sem investimento", texto: "Você não compra equipamento nem paga nada antes de economizar." },
   { titulo: "Sem taxa de adesão", texto: "Entrar não custa nada." },
   { titulo: "Sem fidelidade", texto: "Quer sair? Basta avisar com 60 dias de antecedência." },
   { titulo: "Continua com a Coelba", texto: "Mesma distribuidora, mesmo atendimento, mesmo padrão de energia." },
   { titulo: "Só paga depois", texto: "Você começa a pagar a ACENDER só depois que os créditos chegam na sua conta." },
   { titulo: "Energia limpa", texto: "Sua empresa passa a usar energia solar renovável e pode comunicar isso aos clientes." },
-  { titulo: "Serve para imóvel alugado", texto: "Como nada é instalado, funciona mesmo se o ponto não for seu." },
+  {
+    titulo: "Serve para imóvel alugado",
+    texto: "Como nada é instalado, funciona mesmo se o ponto não for seu. Se a conta estiver no nome de outra pessoa, a gente faz a troca de titularidade.",
+  },
 ] as const;
 
 export const PARA_VOCE = [
@@ -51,11 +57,11 @@ export const AINDA_NAO = [
 export const FAQ = [
   {
     p: "Preciso instalar alguma coisa na minha empresa?",
-    r: "Não. A energia é gerada nas usinas da ACENDER e vira crédito na sua conta da Coelba. Nada é instalado no seu imóvel.",
+    r: "Não. Nada é instalado no seu imóvel. A energia continua sendo entregue pela Coelba, e a geração das usinas da ACENDER vira crédito que abate o seu consumo na conta.",
   },
   {
     p: "Vou trocar de distribuidora?",
-    r: "Não. Você continua cliente da Coelba, com a mesma energia, o mesmo padrão e o mesmo atendimento em caso de falta de luz.",
+    r: "Não. A energia continua sendo entregue pela Coelba, com o mesmo padrão e o mesmo atendimento em caso de falta de luz.",
   },
   {
     p: "Quanto eu vou economizar?",
@@ -71,15 +77,15 @@ export const FAQ = [
   },
   {
     p: "Como vou pagar?",
-    r: "Você continua pagando a conta da Coelba, já com o valor menor, e paga à ACENDER pelos créditos recebidos. A soma das duas fica abaixo do que você pagava antes.",
+    r: "Depois da troca de titularidade, a conta da Coelba passa para o nome da ACENDER, e quem paga a Coelba somos nós. Você recebe uma fatura única da ACENDER, com todas as informações da conta da Coelba, o desconto daquele mês e o código de barras ou QR Code para pagamento.",
   },
   {
     p: "Quanto tempo leva para começar a economizar?",
-    r: "Depois que você assina, a ACENDER faz o cadastro junto à Coelba e os créditos começam a aparecer na sua fatura.",
+    r: "Em até 90 dias após a troca de titularidade. Depois que você assina, a ACENDER faz a troca junto à Coelba e os créditos passam a abater o seu consumo.",
   },
   {
     p: "Funciona se o imóvel for alugado?",
-    r: "Sim. Como nada é instalado, basta a conta de luz estar no nome da empresa ou do responsável pelo contrato.",
+    r: "Sim. Como nada é instalado, funciona mesmo se o ponto não for seu. E mesmo que a conta de luz esteja no nome de outra pessoa, a gente faz a troca de titularidade.",
   },
   {
     p: "Minha empresa pode participar?",

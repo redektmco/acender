@@ -179,7 +179,8 @@ a {
   padding-inline: 0.06em;
 }
 
-.hero .marca-sol {
+.hero .marca-sol,
+.obrigado .marca-sol {
   color: var(--sun);
   background: none;
   padding: 0;
@@ -1872,9 +1873,41 @@ a {
   height: 18px;
 }
 
+/* Resultado revelado depois do cadastro: texto à esquerda, papel da conta impresso à direita */
+.obrigado__corpo--conta {
+  max-width: 72rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: clamp(32px, 5vw, 72px);
+  align-items: center;
+}
+
+.conta--obrigado {
+  width: 100%;
+  max-width: 420px;
+  justify-self: end;
+}
+
+/* Prévia da simulação antes do cadastro: o valor fica escondido até o lead preencher os dados */
+.conta--bloqueada .conta__economia-valor strong,
+.conta--bloqueada .conta__ano {
+  color: rgba(245, 193, 36, 0.6);
+  letter-spacing: 0.08em;
+}
+
 /* ---------- Responsivo ---------- */
 
 @media (max-width: 899px) {
+  .obrigado__corpo--conta {
+    grid-template-columns: 1fr;
+  }
+
+  .conta--obrigado {
+    justify-self: start;
+    order: -1;
+    margin-top: 8px;
+  }
+
   .hero__grade,
   .dor__grade,
   .simulador__grade,

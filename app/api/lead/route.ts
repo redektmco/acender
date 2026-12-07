@@ -45,6 +45,7 @@ export async function POST(req: Request) {
   const nome = str(raw.nome, 120);
   const empresa = str(raw.empresa, 160);
   const phone = str(raw.whatsapp, 30).replace(/\D/g, "");
+  const email = str(raw.email, 200).toLowerCase();
 
   const missing: string[] = [];
   if (!Number.isFinite(conta) || conta < 1 || conta > 1_000_000) missing.push("conta");
@@ -53,6 +54,7 @@ export async function POST(req: Request) {
   if (segmento !== "residencia" && !TIPOS_CONTA.some((o) => o.value === tipo)) missing.push("tipoConta");
   if (nome.length < 2) missing.push("nome");
   if (phone.length < 10 || phone.length > 11) missing.push("whatsapp");
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) missing.push("email");
   if (raw.consentimento !== true) missing.push("consentimento");
 
   const status = classificar(conta, segmento, tipo);
@@ -99,6 +101,7 @@ export async function POST(req: Request) {
       empresa: empresa || null,
       whatsapp: phone,
       whatsapp_e164: `+55${phone}`,
+      email,
     },
     consentimento_contato: true,
     campanha: {
