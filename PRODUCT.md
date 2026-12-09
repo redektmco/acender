@@ -43,6 +43,8 @@ A ACENDER constrói e opera usinas solares próprias na Bahia (40 usinas, desde 
 - A energia continua sendo entregue pela Coelba; a ACENDER só compensa créditos na conta. Nunca dizer que "a energia vem das usinas".
 - Modelo de cobrança (cliente, 07/12/2026): a ACENDER faz a troca de titularidade da conta junto à Coelba e paga a Coelba; o cliente recebe uma fatura única da ACENDER com as informações da conta da Coelba, o desconto do mês e código de barras ou QR Code. Funciona mesmo com a conta no nome de terceiros.
 - Prazo: economia em até 90 dias após a troca de titularidade.
+- Programa "Indique e ganhe" (cliente, 09/12/2026): quem indica recebe 20% do valor da primeira fatura ACENDER paga pelo cliente indicado, sem limite de indicações. O indicado precisa ser Grupo B com conta a partir de R$ 300/mês. Indicação pelo WhatsApp.
+- Termo: "conta de energia", nunca "conta de luz".
 - Residências são atendidas, mas não entram na comunicação da página.
 - Dobra de depoimentos só vai ao ar com depoimentos reais autorizados; até lá, fica fora.
 

@@ -40,12 +40,17 @@ export const SEM_PEGADINHA = [
   },
 ] as const;
 
-// Programa de indicação (pedido do cliente em 09/12/2026). Base do cashback não definida: manter o texto genérico.
+// Programa de indicação "Indique e ganhe" (orientação do cliente em 09/12/2026).
 export const INDICACAO = [
-  { titulo: "Feche com a ACENDER", texto: "Simule, receba sua proposta e assine. Sem obra e sem investimento." },
-  { titulo: "Indique outras empresas", texto: "Depois que você fecha, nossa equipe pede suas indicações: o vizinho, o fornecedor, outro comércio." },
-  { titulo: "A indicação fechou?", texto: "Você ganha 20% de cashback no primeiro mês." },
+  { titulo: "Indique.", texto: "Mande o contato de um comércio ou pequena indústria da Bahia pelo nosso WhatsApp." },
+  { titulo: "A gente cuida do resto.", texto: "Fazemos a simulação e a proposta, e a troca de titularidade com a Coelba." },
+  {
+    titulo: "Receba seu cashback.",
+    texto: "Assim que o cliente indicado pagar a primeira fatura ACENDER, você recebe 20% do valor dela.",
+  },
 ] as const;
+
+export const WA_INDICACAO = "Olá! Quero indicar uma empresa para a ACENDER.";
 
 export const PARA_VOCE = [
   "Você tem açougue, mercado, padaria, restaurante, oficina, pequena fábrica ou outro negócio com equipamento ligado o dia todo",
@@ -106,7 +111,14 @@ export const FAQ = [
     p: "O que acontece se a usina gerar menos em um mês?",
     r: "Você recebe menos créditos naquele mês e paga à ACENDER só pelo que recebeu. Você nunca paga por energia que não chegou.",
   },
+  {
+    p: "Ganho alguma coisa se indicar outra empresa?",
+    r: "Sim. Se a empresa indicada virar cliente, você recebe 20% de cashback sobre o valor da primeira fatura ACENDER dela. O pagamento é feito depois que o cliente indicado paga essa fatura.",
+  },
 ] as const;
 
 export const AVISO_LEGAL =
   "A economia apresentada é uma estimativa e pode variar conforme o consumo da unidade e a geração da usina em cada período. A ACENDER não comercializa energia elétrica: o modelo é de locação de parte da usina, com compensação de créditos pela distribuidora, conforme a Lei 14.300/2022.";
+
+export const AVISO_INDICACAO =
+  "Programa de indicação: o cashback corresponde a 20% do valor da primeira fatura ACENDER paga pelo cliente indicado. O indicado precisa atender aos critérios de adesão (Grupo B, conta a partir de R$ 300/mês). Consulte as condições pelo WhatsApp.";

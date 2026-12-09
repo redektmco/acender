@@ -15,7 +15,18 @@ import {
 } from "@/components/icons";
 import { Simulador } from "@/components/simulador";
 import { Rastreio, WhatsAppFlutuante } from "@/components/whatsapp";
-import { AINDA_NAO, AVISO_LEGAL, CREDIBILIDADE, FAQ, INDICACAO, PARA_VOCE, PASSOS, SEM_PEGADINHA } from "@/lib/conteudo";
+import {
+  AINDA_NAO,
+  AVISO_INDICACAO,
+  AVISO_LEGAL,
+  CREDIBILIDADE,
+  FAQ,
+  INDICACAO,
+  PARA_VOCE,
+  PASSOS,
+  SEM_PEGADINHA,
+  WA_INDICACAO,
+} from "@/lib/conteudo";
 import { EMPRESA, INSTAGRAM_URL, PRIVACY_URL, TERMS_URL, WA_GERAL, brl, economiaEstimada, whatsappLink } from "@/lib/config";
 
 const EXEMPLO_CONTA = 1000;
@@ -295,39 +306,52 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Indicação com cashback */}
+        {/* Indique e ganhe: programa de indicação com cashback */}
         <section className="indica" aria-labelledby="indica-titulo">
           <div className="indica__grade wrap">
-              <h2 id="indica-titulo">
-                Indique outra empresa e ganhe <span className="marca-sol">20% de cashback</span>
-              </h2>
-              <p className="indica__sub">
-                Economia boa a gente divide. Depois que você fecha com a ACENDER, pedimos suas indicações. Se a empresa indicada fechar também, você ganha 20% de cashback no primeiro mês.
-              </p>
-              <ol className="linha linha--vertical indica__passos">
-                {INDICACAO.map((p, i) => (
-                  <li key={p.titulo} className="linha__passo">
-                    <span className="linha__marco" aria-hidden="true">
-                      {i + 1}
-                    </span>
-                    <h3>{p.titulo}</h3>
-                    <p>{p.texto}</p>
-                  </li>
-                ))}
-              </ol>
-              <CtaSimular className="indica__cta">Quero começar a economizar</CtaSimular>
+            <p className="indica__selo">
+              <Raios className="hero__tag-raios" /> Indique e ganhe
+            </p>
+            <h2 id="indica-titulo">
+              Conhece outro negócio que paga caro na conta de energia? Indique e ganhe{" "}
+              <span className="marca-sol">20% de cashback</span>.
+            </h2>
+            <p className="indica__sub">
+              Quando a empresa que você indicar virar cliente ACENDER, você recebe de volta 20% do valor da primeira fatura dela. Ela começa a economizar e você ganha junto.
+            </p>
+            <ol className="linha linha--vertical indica__passos">
+              {INDICACAO.map((p, i) => (
+                <li key={p.titulo} className="linha__passo">
+                  <span className="linha__marco" aria-hidden="true">
+                    {i + 1}
+                  </span>
+                  <h3>{p.titulo}</h3>
+                  <p>{p.texto}</p>
+                </li>
+              ))}
+            </ol>
+            <p className="indica__apoio">Não há limite de indicações. Quanto mais negócios você indicar, mais cashback recebe.</p>
+            <a
+              className="btn btn--sol btn--grande indica__cta"
+              href={whatsappLink(WA_INDICACAO)}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-local="indicacao"
+            >
+              <IconWhatsApp /> Quero indicar uma empresa
+            </a>
             <ContaPapel
               className="conta--indica"
-              titulo="Indicação fechada"
+              titulo="Indique e ganhe"
               marca="Cashback para quem indicou"
               linhas={[
-                { rotulo: "Você já é cliente ACENDER", valor: "sim" },
-                { rotulo: "Empresa indicada fechou", valor: "sim", destaque: true },
+                { rotulo: "Empresa indicada virou cliente", valor: "sim" },
+                { rotulo: "Primeira fatura ACENDER dela", valor: "paga", destaque: true },
               ]}
               economiaRotulo="Seu cashback"
               prefixo=""
               economia="20%"
-              sufixo="no primeiro mês"
+              sufixo="do valor da fatura dela"
             />
           </div>
         </section>
@@ -388,6 +412,7 @@ export default function Home() {
           </nav>
         </div>
         <p className="rodape__aviso wrap">{AVISO_LEGAL}</p>
+        <p className="rodape__aviso-extra wrap">{AVISO_INDICACAO}</p>
         <p className="rodape__credito wrap">Imagens ilustrativas.</p>
       </footer>
 

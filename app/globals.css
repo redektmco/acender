@@ -1620,9 +1620,11 @@ a {
   display: grid;
   grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
   grid-template-areas:
+    "selo papel"
     "titulo papel"
     "sub papel"
     "passos papel"
+    "apoio papel"
     "cta papel";
   column-gap: clamp(40px, 6vw, 96px);
   align-items: start;
@@ -1630,6 +1632,34 @@ a {
 
 .indica h2 {
   grid-area: titulo;
+  max-width: 22ch;
+}
+
+.indica__selo {
+  grid-area: selo;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  color: var(--sun);
+}
+
+.indica__apoio {
+  grid-area: apoio;
+  margin-bottom: 28px;
+  padding: 14px 18px;
+  border: 1px solid rgb(245 193 36 / 0.45);
+  border-radius: 12px;
+  color: #fff;
+  font-weight: 500;
+  max-width: 52ch;
+}
+
+.indica__cta svg:first-child {
+  width: 22px;
+  height: 22px;
 }
 
 .indica__sub {
@@ -1652,7 +1682,6 @@ a {
 
 .indica h2 {
   color: #fff;
-  max-width: 18ch;
 }
 
 .indica .marca-sol {
@@ -1899,6 +1928,12 @@ a {
   line-height: 1.6;
 }
 
+.rodape__aviso-extra {
+  margin-top: 12px;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+
 .rodape__credito {
   margin-top: 12px;
   font-size: 0.75rem;
@@ -2012,10 +2047,12 @@ a {
   .indica__grade {
     grid-template-columns: 1fr;
     grid-template-areas:
+      "selo"
       "titulo"
       "sub"
       "papel"
       "passos"
+      "apoio"
       "cta";
   }
 
