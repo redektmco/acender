@@ -12,7 +12,7 @@ Next.js (App Router) + TypeScript, hospedado na Vercel. Rota de servidor (`/api/
 
 ## Users
 
-Dono de comércio ou de pequena indústria na Bahia (açougue, mercado, padaria, restaurante, oficina, pequena fábrica), com conta de luz a partir de R$ 300/mês, baixa tensão (Grupo B). Chega por anúncio no Google ou na Meta, quase sempre pelo celular, com pouco tempo e desconfiado de "pegadinha". Imóvel próprio ou alugado.
+Dono de comércio ou de pequena indústria na Bahia (açougue, mercado, padaria, restaurante, oficina, pequena fábrica), com conta de energia a partir de R$ 300/mês, baixa tensão (Grupo B). Chega por anúncio no Google ou na Meta, quase sempre pelo celular, com pouco tempo e desconfiado de "pegadinha". Imóvel próprio ou alugado.
 
 ## Product Purpose
 
@@ -20,7 +20,7 @@ LP de sprint (Fast Traffic) da ACENDER: energia solar por assinatura. O visitant
 
 ## Positioning
 
-A ACENDER constrói e opera usinas solares próprias na Bahia (40 usinas, desde 2018). A energia gerada vira crédito na conta da Coelba do cliente. Sem obra, sem placa, sem investimento, sem adesão, sem fidelidade; paga só depois de receber os créditos. Fala com quem gera a energia, não com intermediário.
+A ACENDER constrói e opera usinas solares próprias na Bahia (40 usinas, desde 2021). A energia gerada vira crédito na conta da Coelba do cliente. Sem obra, sem placa, sem investimento, sem adesão, sem fidelidade; paga só depois de receber os créditos. Fala com quem gera a energia, não com intermediário.
 
 ## Operating Context
 
@@ -56,7 +56,7 @@ A ACENDER constrói e opera usinas solares próprias na Bahia (40 usinas, desde 
 ## Evidence on Hand
 
 - Copy completa da agência (Copy da Landing Page — ACENDER, Fast Traffic, 01/12/2026).
-- Números confirmados na copy: 40 usinas na Bahia, desde 2018, até 20% de economia estimada, R$ 0 de investimento/obra/adesão.
+- Números confirmados na copy: 40 usinas na Bahia, desde 2021, até 20% de economia estimada, R$ 0 de investimento/obra/adesão.
 - Sem fotos nem vídeo da ACENDER ainda: usina por banco de imagem licenciado e dono de comércio gerado por IA, ambos provisórios.
 - Sem depoimentos. Multa de saída e redação jurídica do FAQ pendentes. Prazo confirmado: até 90 dias após a troca de titularidade.
 

@@ -1,6 +1,6 @@
 ---
 name: ACENDER
-description: A conta de luz como objeto da página, no azul e amarelo do logo.
+description: A conta de energia como objeto da página, no azul e amarelo do logo.
 colors:
   navy: "#003366"
   navy-deep: "#002447"
@@ -31,7 +31,7 @@ radius:
 
 ## Ideia
 
-O número em reais é o herói, impresso num papel de conta de luz (cartão branco, régua azul no topo, linhas tracejadas, borda inferior serrilhada). A usina aparece só de longe, vista do alto, como origem dos créditos. Nada de placa em close ou montagem.
+O número em reais é o herói, impresso num papel de conta de energia (cartão branco, régua azul no topo, linhas tracejadas, borda inferior serrilhada). A usina aparece só de longe, vista do alto, como origem dos créditos. Nada de placa em close ou montagem.
 
 ## Cor
 

@@ -155,7 +155,7 @@ export function Simulador() {
             <fieldset className="sim__campo" key="conta">
               <legend>
                 <h3 ref={tituloRef} tabIndex={-1}>
-                  Quanto sua empresa paga de luz por mês, em média?
+                  Quanto sua empresa paga na conta de energia por mês, em média?
                 </h3>
               </legend>
               <label className="sim__valor" htmlFor={`${uid}-valor`}>
@@ -183,7 +183,7 @@ export function Simulador() {
                 max={SIM.sliderMax}
                 step={SIM.sliderStep}
                 value={Math.min(Math.max(conta, SIM.sliderMin), SIM.sliderMax)}
-                aria-label="Valor médio da conta de luz por mês"
+                aria-label="Valor médio da conta de energia por mês"
                 aria-valuetext={brl(conta)}
                 style={{ ["--pct" as string]: `${((Math.min(Math.max(conta, SIM.sliderMin), SIM.sliderMax) - SIM.sliderMin) / (SIM.sliderMax - SIM.sliderMin)) * 100}%` }}
                 onChange={(e) => setValor(Number(e.target.value))}
@@ -554,7 +554,7 @@ function Resultado({
             titulo="Sua simulação"
             marca={`${cidade} · BA`}
             linhas={[
-              { rotulo: "Conta de luz hoje", valor: `${brl(conta)}/mês` },
+              { rotulo: "Conta de energia hoje", valor: `${brl(conta)}/mês` },
               { rotulo: "Créditos de energia solar", valor: "na conta da Coelba", destaque: true },
             ]}
             economia="R$ •••"
@@ -628,7 +628,7 @@ function Resultado({
             <label htmlFor={`${uid}-arquivo`} className="arquivo__alvo">
               <IconUpload />
               <span>
-                <strong>{arquivo ? arquivo.name : "Foto ou PDF da última conta de luz"}</strong>
+                <strong>{arquivo ? arquivo.name : "Foto ou PDF da última conta de energia"}</strong>
                 <small>{arquivo ? "Toque para trocar o arquivo" : "Opcional. Envie agora e receba sua proposta mais rápido."}</small>
               </span>
             </label>

@@ -40,4 +40,4 @@ export function whatsappLink(text: string): string {
   return WHATSAPP_NUMBER ? `https://wa.me/${WHATSAPP_NUMBER}?${q}` : `https://wa.me/?${q}`;
 }
 
-export const WA_GERAL = "Olá! Vim pelo site da ACENDER e quero saber quanto minha empresa pode economizar na conta de luz.";
+export const WA_GERAL = "Olá! Vim pelo site da ACENDER e quero saber quanto minha empresa pode economizar na conta de energia.";

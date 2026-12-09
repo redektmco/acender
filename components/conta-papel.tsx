@@ -2,7 +2,7 @@ import { Raios } from "./icons";
 
 type Linha = { rotulo: string; valor: string; destaque?: boolean };
 
-/** Papel de conta de luz: o objeto da página. Imprime uma vez ao aparecer. */
+/** Papel de conta de energia: o objeto da página. Imprime uma vez ao aparecer. */
 export function ContaPapel({
   titulo,
   marca,
@@ -10,6 +10,9 @@ export function ContaPapel({
   economia,
   economiaAno,
   rodape,
+  economiaRotulo = "Economia estimada",
+  prefixo = "até",
+  sufixo = "/mês",
   className = "",
 }: {
   titulo: string;
@@ -18,6 +21,9 @@ export function ContaPapel({
   economia: string;
   economiaAno?: string;
   rodape?: string;
+  economiaRotulo?: string;
+  prefixo?: string;
+  sufixo?: string;
   className?: string;
 }) {
   return (
@@ -39,10 +45,15 @@ export function ContaPapel({
           ))}
         </dl>
         <div className="conta__economia">
-          <p className="conta__economia-rotulo">Economia estimada</p>
+          <p className="conta__economia-rotulo">{economiaRotulo}</p>
           <p className="conta__economia-valor">
-            <span className="conta__ate">até</span> <strong>{economia}</strong>
-            <span className="conta__mes">/mês</span>
+            {prefixo ? (
+              <>
+                <span className="conta__ate">{prefixo}</span>{" "}
+              </>
+            ) : null}
+            <strong>{economia}</strong>
+            {sufixo ? <span className="conta__mes">{sufixo}</span> : null}
           </p>
           {economiaAno ? <p className="conta__ano">até {economiaAno} por ano</p> : null}
         </div>

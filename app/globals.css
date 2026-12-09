@@ -123,6 +123,7 @@ a {
 
 .hero :focus-visible,
 .como :focus-visible,
+.indica :focus-visible,
 .simulador__cabeca :focus-visible,
 .rodape :focus-visible,
 .obrigado :focus-visible,
@@ -315,7 +316,7 @@ a {
   stroke-width: 2.4;
 }
 
-/* ---------- Papel da conta de luz ---------- */
+/* ---------- Papel da conta de energia ---------- */
 
 .conta {
   filter: drop-shadow(var(--shadow-paper));
@@ -1607,6 +1608,116 @@ a {
   border-radius: var(--radius-lg);
 }
 
+/* ---------- Indicação com cashback ---------- */
+
+.indica {
+  padding-block: var(--space-section);
+  background: var(--navy-deep);
+  color: #fff;
+}
+
+.indica__grade {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  grid-template-areas:
+    "titulo papel"
+    "sub papel"
+    "passos papel"
+    "cta papel";
+  column-gap: clamp(40px, 6vw, 96px);
+  align-items: start;
+}
+
+.indica h2 {
+  grid-area: titulo;
+}
+
+.indica__sub {
+  grid-area: sub;
+}
+
+.indica__passos {
+  grid-area: passos;
+}
+
+.indica__cta {
+  grid-area: cta;
+  justify-self: start;
+}
+
+.conta--indica {
+  grid-area: papel;
+  align-self: center;
+}
+
+.indica h2 {
+  color: #fff;
+  max-width: 18ch;
+}
+
+.indica .marca-sol {
+  color: var(--sun);
+  background: none;
+  padding: 0;
+}
+
+.indica__sub {
+  margin-top: 18px;
+  font-size: 1.125rem;
+  color: var(--on-navy-muted);
+  max-width: 52ch;
+}
+
+.linha--vertical {
+  grid-template-columns: 1fr;
+  gap: 28px;
+  margin: 40px 0 40px;
+}
+
+.linha--vertical::before {
+  content: none;
+}
+
+.linha--vertical .linha__passo:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 23px;
+  top: 56px;
+  bottom: -20px;
+  width: 2px;
+  background: repeating-linear-gradient(180deg, var(--sun) 0 10px, transparent 10px 18px);
+  opacity: 0.8;
+}
+
+.linha--vertical .linha__passo {
+  padding-left: 72px;
+}
+
+.linha--vertical .linha__marco {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.linha--vertical .linha__passo h3 {
+  margin-top: 10px;
+}
+
+.linha--vertical .linha__passo p {
+  max-width: 46ch;
+}
+
+.conta--indica {
+  width: 100%;
+  max-width: 400px;
+  justify-self: end;
+  transform: rotate(1.5deg);
+}
+
+.conta--indica .conta__economia-valor strong {
+  font-size: clamp(2.75rem, 2rem + 2.4vw, 4rem);
+}
+
 /* ---------- Dobra 9: perguntas frequentes ---------- */
 
 .faq {
@@ -1898,6 +2009,25 @@ a {
 /* ---------- Responsivo ---------- */
 
 @media (max-width: 899px) {
+  .indica__grade {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "titulo"
+      "sub"
+      "papel"
+      "passos"
+      "cta";
+  }
+
+  .conta--indica {
+    margin-top: 36px;
+  }
+
+  .conta--indica {
+    justify-self: center;
+    transform: none;
+  }
+
   .obrigado__corpo--conta {
     grid-template-columns: 1fr;
   }

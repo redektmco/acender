@@ -2,14 +2,14 @@
 
 export const CREDIBILIDADE = [
   { pre: "", numero: "40", pos: "usinas", legenda: "construídas na Bahia" },
-  { pre: "Desde", numero: "2018", pos: "", legenda: "gerando energia solar no estado" },
+  { pre: "Desde", numero: "2021", pos: "", legenda: "gerando energia solar no estado" },
   { pre: "Até", numero: "20%", pos: "", legenda: "de economia estimada na conta" },
   { pre: "", numero: "R$ 0", pos: "", legenda: "de investimento, obra ou adesão" },
 ] as const;
 
 export const PASSOS = [
   {
-    titulo: "Envie sua conta de luz.",
+    titulo: "Envie sua conta de energia.",
     texto: "Pelo simulador ou pelo WhatsApp, só precisamos da foto da última fatura para calcular sua economia.",
   },
   {
@@ -40,9 +40,16 @@ export const SEM_PEGADINHA = [
   },
 ] as const;
 
+// Programa de indicação (pedido do cliente em 09/12/2026). Base do cashback não definida: manter o texto genérico.
+export const INDICACAO = [
+  { titulo: "Feche com a ACENDER", texto: "Simule, receba sua proposta e assine. Sem obra e sem investimento." },
+  { titulo: "Indique outras empresas", texto: "Depois que você fecha, nossa equipe pede suas indicações: o vizinho, o fornecedor, outro comércio." },
+  { titulo: "A indicação fechou?", texto: "Você ganha 20% de cashback no primeiro mês." },
+] as const;
+
 export const PARA_VOCE = [
   "Você tem açougue, mercado, padaria, restaurante, oficina, pequena fábrica ou outro negócio com equipamento ligado o dia todo",
-  "Sua conta de luz é de R$ 300 ou mais por mês",
+  "Sua conta de energia é de R$ 300 ou mais por mês",
   "Sua empresa está em qualquer cidade da Bahia atendida pela Coelba",
   "Sua conta é de baixa tensão (Grupo B), a da maioria dos comércios",
   "Você está em imóvel próprio ou alugado",
@@ -85,7 +92,7 @@ export const FAQ = [
   },
   {
     p: "Funciona se o imóvel for alugado?",
-    r: "Sim. Como nada é instalado, funciona mesmo se o ponto não for seu. E mesmo que a conta de luz esteja no nome de outra pessoa, a gente faz a troca de titularidade.",
+    r: "Sim. Como nada é instalado, funciona mesmo se o ponto não for seu. E mesmo que a conta de energia esteja no nome de outra pessoa, a gente faz a troca de titularidade.",
   },
   {
     p: "Minha empresa pode participar?",

@@ -35,7 +35,7 @@ export function Obrigado() {
   useEffect(() => setAberto(emHorarioComercial()), []);
 
   const mensagem = qualificado
-    ? `Olá! Fiz a simulação no site e quero receber minha proposta. Sou ${nome || "[Nome]"}, da ${empresa || "[Empresa]"}, em ${cidade || "[Cidade]"}. Vou mandar a foto da conta de luz.`
+    ? `Olá! Fiz a simulação no site e quero receber minha proposta. Sou ${nome || "[Nome]"}, da ${empresa || "[Empresa]"}, em ${cidade || "[Cidade]"}. Vou mandar a foto da conta de energia.`
     : `Olá! Deixei meu contato no site da ACENDER. Sou ${nome || "[Nome]"}, de ${cidade || "[Cidade]"}.`;
 
   return (
@@ -97,7 +97,7 @@ export function Obrigado() {
                   Um especialista da ACENDER vai falar com você pelo WhatsApp em
                   poucos minutos (de segunda a sexta, das 8h às 18h). Para
                   receber sua proposta ainda hoje, mande agora a foto da sua
-                  última conta de luz.
+                  última conta de energia.
                 </p>
               )
             ) : (
@@ -142,7 +142,7 @@ export function Obrigado() {
                 .join(" · ")}
               linhas={[
                 {
-                  rotulo: "Conta de luz hoje",
+                  rotulo: "Conta de energia hoje",
                   valor: `${brl(valorConta)}/mês`,
                 },
                 {

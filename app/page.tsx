@@ -15,7 +15,7 @@ import {
 } from "@/components/icons";
 import { Simulador } from "@/components/simulador";
 import { Rastreio, WhatsAppFlutuante } from "@/components/whatsapp";
-import { AINDA_NAO, AVISO_LEGAL, CREDIBILIDADE, FAQ, PARA_VOCE, PASSOS, SEM_PEGADINHA } from "@/lib/conteudo";
+import { AINDA_NAO, AVISO_LEGAL, CREDIBILIDADE, FAQ, INDICACAO, PARA_VOCE, PASSOS, SEM_PEGADINHA } from "@/lib/conteudo";
 import { EMPRESA, INSTAGRAM_URL, PRIVACY_URL, TERMS_URL, WA_GERAL, brl, economiaEstimada, whatsappLink } from "@/lib/config";
 
 const EXEMPLO_CONTA = 1000;
@@ -53,7 +53,7 @@ export default function Home() {
               <Raios className="hero__tag-raios" /> Energia solar por assinatura para empresas da Bahia
             </p>
             <h1>
-              Sua empresa pode pagar <span className="marca-sol">até 20% menos</span> na conta de luz. Sem obra e sem investimento.
+              Sua empresa pode pagar <span className="marca-sol">até 20% menos</span> na conta de energia. Sem obra e sem investimento.
             </h1>
             <p className="hero__sub">
               Você recebe créditos de energia solar das nossas usinas na Bahia direto na sua conta da Coelba. Nada muda na sua empresa, só o valor que você paga.
@@ -93,9 +93,9 @@ export default function Home() {
             <ContaPapel
               className="conta--hero"
               titulo="Exemplo de simulação"
-              marca="Conta de luz de uma empresa"
+              marca="Conta de energia de uma empresa"
               linhas={[
-                { rotulo: "Conta de luz hoje", valor: `${brl(EXEMPLO_CONTA)}/mês` },
+                { rotulo: "Conta de energia hoje", valor: `${brl(EXEMPLO_CONTA)}/mês` },
                 { rotulo: "Créditos de energia solar", valor: "direto na conta", destaque: true },
               ]}
               economia={brl(EXEMPLO_ECONOMIA)}
@@ -137,7 +137,7 @@ export default function Home() {
               />
             </div>
             <div className="dor__texto">
-              <h2 id="dor-titulo">A conta de luz virou um dos maiores custos fixos do seu negócio?</h2>
+              <h2 id="dor-titulo">A conta de energia virou um dos maiores custos fixos do seu negócio?</h2>
               <p>
                 Freezer ligado 24 horas, câmara fria, balcão refrigerado, máquina que não pode parar. Todo mês a conta chega mais alta e corta direto na sua margem.
                 E as saídas que aparecem quase sempre pedem dinheiro na frente: comprar painel solar, fazer obra, esperar anos para o investimento se pagar.
@@ -266,7 +266,7 @@ export default function Home() {
             <div className="acender__texto">
               <h2 id="acender-titulo">Quem constrói as usinas é quem cuida da sua economia</h2>
               <p>
-                A ACENDER constrói usinas solares na Bahia desde 2018. Já são 40 usinas no estado. Nós cuidamos de tudo: do terreno à construção, da conexão com a Coelba à gestão dos créditos que chegam na sua conta.
+                A ACENDER constrói usinas solares na Bahia desde 2021. Já são 40 usinas no estado. Nós cuidamos de tudo: do terreno à construção, da conexão com a Coelba à gestão dos créditos que chegam na sua conta.
               </p>
               <p>Por isso você não fala com intermediário. Fala com quem gera a energia e acompanha cada kWh que entra na sua fatura.</p>
               <ul className="acender__destaques">
@@ -292,6 +292,43 @@ export default function Home() {
                 loading="lazy"
               />
             </figure>
+          </div>
+        </section>
+
+        {/* Indicação com cashback */}
+        <section className="indica" aria-labelledby="indica-titulo">
+          <div className="indica__grade wrap">
+              <h2 id="indica-titulo">
+                Indique outra empresa e ganhe <span className="marca-sol">20% de cashback</span>
+              </h2>
+              <p className="indica__sub">
+                Economia boa a gente divide. Depois que você fecha com a ACENDER, pedimos suas indicações. Se a empresa indicada fechar também, você ganha 20% de cashback no primeiro mês.
+              </p>
+              <ol className="linha linha--vertical indica__passos">
+                {INDICACAO.map((p, i) => (
+                  <li key={p.titulo} className="linha__passo">
+                    <span className="linha__marco" aria-hidden="true">
+                      {i + 1}
+                    </span>
+                    <h3>{p.titulo}</h3>
+                    <p>{p.texto}</p>
+                  </li>
+                ))}
+              </ol>
+              <CtaSimular className="indica__cta">Quero começar a economizar</CtaSimular>
+            <ContaPapel
+              className="conta--indica"
+              titulo="Indicação fechada"
+              marca="Cashback para quem indicou"
+              linhas={[
+                { rotulo: "Você já é cliente ACENDER", valor: "sim" },
+                { rotulo: "Empresa indicada fechou", valor: "sim", destaque: true },
+              ]}
+              economiaRotulo="Seu cashback"
+              prefixo=""
+              economia="20%"
+              sufixo="no primeiro mês"
+            />
           </div>
         </section>
 

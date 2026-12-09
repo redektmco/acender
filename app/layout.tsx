@@ -9,10 +9,10 @@ export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://acender.vercel.app"),
   title: "ACENDER | Energia solar por assinatura para empresas da Bahia",
   description:
-    "Sua empresa pode pagar até 20% menos na conta de luz, sem obra e sem investimento. Créditos de energia solar das usinas da ACENDER direto na sua conta da Coelba. Simule em 1 minuto.",
+    "Sua empresa pode pagar até 20% menos na conta de energia, sem obra e sem investimento. Créditos de energia solar das usinas da ACENDER direto na sua conta da Coelba. Simule em 1 minuto.",
   applicationName: "ACENDER",
   openGraph: {
-    title: "Sua empresa pode pagar até 20% menos na conta de luz",
+    title: "Sua empresa pode pagar até 20% menos na conta de energia",
     description: "Energia solar por assinatura para empresas da Bahia. Sem obra, sem investimento, sem fidelidade.",
     locale: "pt_BR",
     type: "website",
