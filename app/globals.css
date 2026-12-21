@@ -1916,8 +1916,26 @@ a {
 .rodape__links a {
   display: inline-flex;
   align-items: center;
+  gap: 10px;
   min-height: 44px;
   color: #fff;
+  text-decoration: none;
+}
+
+.rodape__links a span {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.rodape__links svg {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  color: var(--sun);
+}
+
+.rodape__links a:hover span {
+  text-decoration-thickness: 2px;
 }
 
 .rodape__aviso {

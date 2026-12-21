@@ -6,6 +6,8 @@ import {
   IconConversa,
   IconConexao,
   IconFreezer,
+  IconInstagram,
+  IconLinkedIn,
   IconPlacaCusto,
   IconPlus,
   IconUsina,
@@ -413,10 +415,10 @@ export default function Home() {
             {PRIVACY_URL ? <a href={PRIVACY_URL}>Política de Privacidade</a> : null}
             {TERMS_URL ? <a href={TERMS_URL}>Termos de Uso</a> : null}
             <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer">
-              Instagram @cbenergia.acender
+              <IconInstagram /> <span>Instagram @cbenergia.acender</span>
             </a>
             <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">
-              LinkedIn CB Engenharia de Energia
+              <IconLinkedIn /> <span>LinkedIn CB Engenharia de Energia</span>
             </a>
           </nav>
         </div>
