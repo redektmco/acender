@@ -6,12 +6,13 @@ export const WHATSAPP_NUMBER = (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "5571
 export const PRIVACY_URL = process.env.NEXT_PUBLIC_PRIVACY_URL || "";
 export const TERMS_URL = process.env.NEXT_PUBLIC_TERMS_URL || "";
 export const INSTAGRAM_URL = "https://www.instagram.com/cbenergia.acender/";
+export const LINKEDIN_URL = "https://br.linkedin.com/company/cb-engenharia-de-energia";
 
 /** Rodapé: preencher quando a ACENDER enviar os dados. Linhas vazias não aparecem. */
 export const EMPRESA = {
-  razaoSocial: process.env.NEXT_PUBLIC_RAZAO_SOCIAL || "",
-  cnpj: process.env.NEXT_PUBLIC_CNPJ || "",
-  endereco: process.env.NEXT_PUBLIC_ENDERECO || "",
+  razaoSocial: process.env.NEXT_PUBLIC_RAZAO_SOCIAL || "CB SERVICOS DE ENGENHARIA DE ENERGIA LTDA - ME",
+  cnpj: process.env.NEXT_PUBLIC_CNPJ || "44.360.906/0001-92",
+  endereco: process.env.NEXT_PUBLIC_ENDERECO || "RUA JOAO EVANGELISTA SOBRINHO 35, Centro, Ipira - BA",
 };
 
 // Simulador. Fórmula sugerida no doc da agência, a validar com a ACENDER antes de publicar:

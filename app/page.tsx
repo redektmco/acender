@@ -27,7 +27,7 @@ import {
   SEM_PEGADINHA,
   WA_INDICACAO,
 } from "@/lib/conteudo";
-import { EMPRESA, INSTAGRAM_URL, PRIVACY_URL, TERMS_URL, WA_GERAL, brl, economiaEstimada, whatsappLink } from "@/lib/config";
+import { EMPRESA, INSTAGRAM_URL, LINKEDIN_URL, PRIVACY_URL, TERMS_URL, WA_GERAL, brl, economiaEstimada, whatsappLink } from "@/lib/config";
 
 const EXEMPLO_CONTA = 1000;
 const EXEMPLO_ECONOMIA = economiaEstimada(EXEMPLO_CONTA);
@@ -397,9 +397,15 @@ export default function Home() {
           <div>
             <img className="rodape__logo" src="/brand/acender-negativo.svg" alt="ACENDER, Energia que compensa" width={736} height={232} loading="lazy" />
             <p className="rodape__linha">Energia solar por assinatura para empresas da Bahia</p>
-            {[EMPRESA.razaoSocial, EMPRESA.cnpj && `CNPJ ${EMPRESA.cnpj}`, EMPRESA.endereco].filter(Boolean).length ? (
+            {EMPRESA.razaoSocial || EMPRESA.cnpj ? (
               <p className="rodape__empresa">
-                ACENDER · {[EMPRESA.razaoSocial, EMPRESA.cnpj && `CNPJ ${EMPRESA.cnpj}`, EMPRESA.endereco].filter(Boolean).join(" · ")}
+                {[EMPRESA.razaoSocial, EMPRESA.cnpj && `CNPJ ${EMPRESA.cnpj}`].filter(Boolean).join(" - ")}
+                {EMPRESA.endereco ? (
+                  <>
+                    <br />
+                    {EMPRESA.endereco}
+                  </>
+                ) : null}
               </p>
             ) : null}
           </div>
@@ -409,11 +415,23 @@ export default function Home() {
             <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer">
               Instagram @cbenergia.acender
             </a>
+            <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">
+              LinkedIn CB Engenharia de Energia
+            </a>
           </nav>
         </div>
         <p className="rodape__aviso wrap">{AVISO_LEGAL}</p>
         <p className="rodape__aviso-extra wrap">{AVISO_INDICACAO}</p>
         <p className="rodape__credito wrap">Imagens ilustrativas.</p>
+        <div className="rodape__assinatura wrap">
+          <p className="rodape__agencia">
+            Desenvolvido e gerenciado por
+            <img src="/brand/v4-oliveira-branco.png" alt="V4 Oliveira & Co" width={454} height={122} loading="lazy" />
+          </p>
+          <p className="rodape__copyright">
+            Copyright © {new Date().getFullYear()} ACENDER · CB Serviços de Engenharia de Energia. Todos os direitos reservados.
+          </p>
+        </div>
       </footer>
 
       <WhatsAppFlutuante />

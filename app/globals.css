@@ -1939,6 +1939,33 @@ a {
   font-size: 0.75rem;
 }
 
+.rodape__assinatura {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 32px;
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid rgb(255 255 255 / 0.14);
+  font-size: 0.8125rem;
+}
+
+.rodape__agencia {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.rodape__agencia img {
+  width: auto;
+  height: 30px;
+}
+
+.rodape__copyright {
+  font-style: italic;
+}
+
 /* ---------- WhatsApp flutuante (só celular) ---------- */
 
 .wa-flutuante {
