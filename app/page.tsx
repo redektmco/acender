@@ -49,13 +49,6 @@ export default function Home() {
         Ir para o simulador
       </a>
 
-      {/* Faixa de assinatura da CB Engenharia */}
-      <div className="faixa-cb">
-        <p className="wrap">
-          Por <strong>CB Engenharia</strong>
-        </p>
-      </div>
-
       {/* Dobra 1 — Hero */}
       <header className="hero">
         <div className="hero__topo wrap">
@@ -422,11 +415,6 @@ export default function Home() {
         <p className="rodape__aviso-extra wrap">{AVISO_INDICACAO}</p>
         <p className="rodape__credito wrap">Imagens ilustrativas.</p>
       </footer>
-      <div className="faixa-cb" data-posicao="fim">
-        <p className="wrap">
-          Por <strong>CB Engenharia</strong>
-        </p>
-      </div>
 
       <WhatsAppFlutuante />
     </>
