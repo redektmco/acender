@@ -1,7 +1,7 @@
 // Configuração da LP. Valores de contato vêm de variáveis de ambiente na Vercel.
 
 /** WhatsApp comercial da ACENDER, só dígitos com DDI e DDD (ex.: 5571999999999). */
-export const WHATSAPP_NUMBER = (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "").replace(/\D/g, "");
+export const WHATSAPP_NUMBER = (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "557184501663").replace(/\D/g, "");
 
 export const PRIVACY_URL = process.env.NEXT_PUBLIC_PRIVACY_URL || "";
 export const TERMS_URL = process.env.NEXT_PUBLIC_TERMS_URL || "";

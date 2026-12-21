@@ -9,7 +9,7 @@ Landing page de energia solar por assinatura da ACENDER, com simulador de econom
 
 | Variável | Obrigatória | Para que serve |
 |---|---|---|
-| `NEXT_PUBLIC_WHATSAPP_NUMBER` | sim | WhatsApp comercial, só números com 55 + DDD (ex.: `5571999999999`). Sem ele, os botões abrem o WhatsApp sem destinatário. |
+| `NEXT_PUBLIC_WHATSAPP_NUMBER` | sim | WhatsApp comercial, só números com 55 + DDD (ex.: `5571999999999`). Sem ele, os botões usam o número padrão do código (`557184501663`). |
 | `LEAD_WEBHOOK_URL` | sim, para receber leads | Webhook do ClickUp (ou Zapier/Make/n8n que cria a tarefa no ClickUp). Sem ele, o lead só aparece no log da Vercel. |
 | `LEAD_WEBHOOK_TOKEN` | não | Enviado como `Authorization: Bearer …`, se o webhook exigir. |
 | `NEXT_PUBLIC_PRIVACY_URL` | sim, antes de publicar | Link da Política de Privacidade (formulário e rodapé). |
