@@ -4,6 +4,7 @@
   --navy: #003366;
   --navy-deep: #002447;
   --navy-raise: #0b4378;
+  --navy-ink: #001a33;
   --sun: #f5c124;
   --sun-hover: #ffd34d;
   --sun-soft: #fdf0c4;
@@ -447,6 +448,29 @@ a {
   line-height: 1.5;
   color: var(--muted);
   font-style: italic;
+}
+
+/* ---------- Faixa "Por CB Engenharia" (topo e fim da página) ---------- */
+
+.faixa-cb {
+  background: var(--navy-ink);
+  color: var(--on-navy-muted);
+}
+
+.faixa-cb p {
+  padding-block: 9px;
+  font-size: 0.8125rem;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+
+.faixa-cb strong {
+  color: var(--on-navy);
+  font-weight: 600;
+}
+
+.faixa-cb[data-posicao="fim"] {
+  border-top: 1px solid rgb(255 255 255 / 0.08);
 }
 
 /* ---------- Hero (Dobra 1) ---------- */
@@ -2191,7 +2215,12 @@ a {
   }
 
   .rodape {
-    padding-bottom: 104px;
+    padding-bottom: 40px;
+  }
+
+  /* espaço para o botão flutuante do WhatsApp não cobrir a faixa do fim */
+  .faixa-cb[data-posicao="fim"] {
+    padding-bottom: 76px;
   }
 
   .wa-flutuante {
