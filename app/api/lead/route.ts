@@ -14,7 +14,7 @@ import {
 
 export const runtime = "nodejs";
 
-// Envia o lead para o ClickUp (ou Zapier, Make, n8n) via webhook.
+// Envia o lead (formulário, simulação e campanha) para o webhook do n8n.
 // Configure LEAD_WEBHOOK_URL na Vercel. Opcional: LEAD_WEBHOOK_TOKEN (vai no header Authorization).
 
 const str = (v: unknown, max = 500) => (typeof v === "string" ? v.trim().slice(0, max) : "");

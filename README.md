@@ -10,14 +10,14 @@ Landing page de energia solar por assinatura da ACENDER, com simulador de econom
 | Variável | Obrigatória | Para que serve |
 |---|---|---|
 | `NEXT_PUBLIC_WHATSAPP_NUMBER` | sim | WhatsApp comercial, só números com 55 + DDD (ex.: `5571999999999`). Sem ele, os botões usam o número padrão do código (`557184501663`). |
-| `LEAD_WEBHOOK_URL` | sim, para receber leads | Webhook do ClickUp (ou Zapier/Make/n8n que cria a tarefa no ClickUp). Sem ele, o lead só aparece no log da Vercel. |
+| `LEAD_WEBHOOK_URL` | sim, para receber leads | Webhook que recebe os leads (hoje, um fluxo no n8n; cadastrado em Production desde 23/12/2026). Sem ele, o lead só aparece no log da Vercel. Mudou o valor? Publique de novo para valer. |
 | `LEAD_WEBHOOK_TOKEN` | não | Enviado como `Authorization: Bearer …`, se o webhook exigir. |
 | `NEXT_PUBLIC_PRIVACY_URL` | sim, antes de publicar | Link da Política de Privacidade (formulário e rodapé). |
 | `NEXT_PUBLIC_TERMS_URL` | não | Link dos Termos de Uso (rodapé). |
 | `NEXT_PUBLIC_RAZAO_SOCIAL`, `NEXT_PUBLIC_CNPJ`, `NEXT_PUBLIC_ENDERECO` | sim, antes de publicar | Linha da empresa no rodapé. Vazio = não aparece. |
 | `NEXT_PUBLIC_SITE_URL` | não | Domínio final (para a imagem de compartilhamento). |
 
-## O que chega no ClickUp
+## O que chega no webhook
 
 `POST` em JSON com `status` (qualificado, conta-baixa, grupo-a, residencial), `residencial` (true/false), `simulacao` (conta mensal, segmento, cidade, tipo de conta, economia estimada por mês e por ano), `contato` (nome, empresa, WhatsApp, e-mail), `campanha` (UTMs, gclid, fbclid, URL de entrada) e `anexo` (foto ou PDF da conta em base64, até 4 MB, quando enviado).
 
